@@ -1,4 +1,5 @@
-# Privacy Policy for Car Services  
+# Privacy Policy for Octane Solutions Apps  
+This policy covers **Car Services** (`com.octane.mint`) and **Octane Attendant** (`com.octaneattendant`), published by Octane Solutions.  
 **Last Updated:** December 17, 2026  
 
 ## 1. Data We Collect  
