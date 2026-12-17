@@ -50,5 +50,5 @@
 
 ## 5. Contact Us  
 For privacy requests or questions:  
-📧 **Email:** privacy@yourdomain.com  
-🏢 **Address:** [OctaneSolutions, 123 Ankara, Cairo, Egypt]  
+📧 **Email:** mohamed.othman@octane-tech.io  
+🏢 **Address:** Octane Solutions, 5A by Waterway, Building C, Cairo, Egypt  
